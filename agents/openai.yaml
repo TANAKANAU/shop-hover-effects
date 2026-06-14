@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shop Image Swap"
+  short_description: "Front/back swaps for shop product images"
+  default_prompt: "Use $shop-hover-effects to turn front/back product images into a stable shop image swap."
